@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>To-Do List</title>
+</head>
+<body>
+    <h2> student information</h2>
+
+    <input  id = "name" placeholder = "Enter your name">
+    <button onclick="savedata();
+    ">save</button>
+    <h3 id="result"></h3>
+    
+
+   
+
+    <script >
+        function savedata(){
+            let name = document.getElementById("name").value; 
+
+            localStorage.setItem("Student name" , name);
+        alert("Data saved");
+                   }
+                   function showdata(){
+                    let data = localStorage.getItem("student name");
+                    document.getElementById("result").innerText = "Student name" + (data ||  "No data")
+                   }
+                   showdata();
+
+
+
+    </script>
+
+</body>
+</html>

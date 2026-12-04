@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" class="login-form">
+    <input type="text" placeholder="Enter name" class="name">
+    <BR></BR>
+    <input type="password" placeholder="Enter password" class="pass">
+    <br><br>
+    <button class="login">Login</button>
+    <p class="message"></p>
+    </form>
+    
+
+
+    <script>
+        const loginform = document.querySelector('.login-form');
+        const name = document.querySelector('.name');
+        const pass = document.querySelector('.pass');
+        const message = document.querySelector('.message');
+        loginform.addEventListener('submit' ,function(event){
+            event.preventDefault();
+            let username = name.value;
+            let userpass = pass.value;
+            if(username === '' || userpass === ''){
+                message.textContent = 'Please!Enter Name & Password';
+                message.style.color = 'green';
+            }else if (username = 'santosh kudape' && userpass === '797464'){
+                message.textContent = 'Login Successful!';
+                message.style.color = 'green';
+            }
+            else{
+                message.textContent = 'invalid name or password';
+                message.style.color = 'red';
+            }
+
+
+        });
+        
+
+    </script>
+    
+</body>
+</html>
